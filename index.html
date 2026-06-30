@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE MONOLITH — Artisanal Fired Clay</title>
+  <meta name="description" content="The Monolith. A singular object of fired clay. Hand-pressed. Eternally yours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__brand">MONOLITH<span>&reg;</span></a>
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="#story">The Object</a>
+        <a href="#craft">Craft</a>
+        <a href="#editions">Editions</a>
+        <a href="#game">Reward</a>
+        <a href="#acquire">Acquire</a>
+      </nav>
+      <a href="#acquire" class="btn btn--ghost nav__cta">Reserve</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" id="heroBg"></div>
+      <div class="hero__content" id="heroContent">
+        <p class="eyebrow reveal">Est. MMXXVI &mdash; A Singular Material Statement</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="reveal">The</span>
+          <span class="reveal hero__title--serif">Monolith</span>
+        </h1>
+        <p class="hero__sub reveal">One object. Fired clay in its purest, most uncompromising form. Owned by few. Understood by fewer.</p>
+        <div class="hero__actions reveal">
+          <a href="#acquire" class="btn btn--solid">Acquire — $14,500</a>
+          <a href="#story" class="btn btn--text">Discover the philosophy &rarr;</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__line"></div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Featured attributes">
+      <div class="marquee__track" id="marquee">
+        <span>Hand-Pressed &bull; Single-Fired &bull; Numbered &bull; Eternal &bull; Hand-Pressed &bull; Single-Fired &bull; Numbered &bull; Eternal &bull;</span>
+        <span>Hand-Pressed &bull; Single-Fired &bull; Numbered &bull; Eternal &bull; Hand-Pressed &bull; Single-Fired &bull; Numbered &bull; Eternal &bull;</span>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story__grid">
+        <div class="story__visual reveal" data-reveal="left">
+          <div class="brick" id="brick" aria-hidden="true">
+            <div class="brick__face brick__face--front"></div>
+            <div class="brick__face brick__face--back"></div>
+            <div class="brick__face brick__face--right"></div>
+            <div class="brick__face brick__face--left"></div>
+            <div class="brick__face brick__face--top"></div>
+            <div class="brick__face brick__face--bottom"></div>
+          </div>
+          <p class="brick__hint">Drag to examine</p>
+        </div>
+        <div class="story__text">
+          <p class="eyebrow reveal">The Object</p>
+          <h2 class="reveal" id="story-title" data-reveal="right">Nothing added.<br />Nothing forgiven.</h2>
+          <p class="reveal" data-reveal="right">The Monolith is a brick. We will not pretend otherwise. What separates it is not adornment but intention &mdash; every grain of clay sourced from a single seam, pressed by hand, and fired exactly once.</p>
+          <p class="reveal" data-reveal="right">It will outlast you, your home, and every fashion that came before it. This is not a purchase. It is a transfer of stewardship.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Key specifications">
+      <div class="stats__grid">
+        <div class="stat reveal"><span class="stat__num" data-target="2.3" data-suffix="kg">0</span><span class="stat__label">Solid Mass</span></div>
+        <div class="stat reveal"><span class="stat__num" data-target="1180" data-suffix="°C">0</span><span class="stat__label">Kiln Temperature</span></div>
+        <div class="stat reveal"><span class="stat__num" data-target="500" data-suffix="+ yrs">0</span><span class="stat__label">Expected Lifespan</span></div>
+        <div class="stat reveal"><span class="stat__num" data-target="99" data-suffix="">0</span><span class="stat__label">Editions Worldwide</span></div>
+      </div>
+    </section>
+
+    <section class="craft" id="craft" aria-labelledby="craft-title">
+      <div class="craft__head">
+        <p class="eyebrow reveal">The Craft</p>
+        <h2 class="reveal" id="craft-title">Four hands. Twelve days.<br />One immutable result.</h2>
+      </div>
+      <div class="craft__steps">
+        <article class="craft__step reveal">
+          <span class="craft__index">01</span>
+          <h3>The Seam</h3>
+          <p>Clay is drawn from a single ancient deposit in the Cotswolds, untouched by machinery for three centuries.</p>
+        </article>
+        <article class="craft__step reveal">
+          <span class="craft__index">02</span>
+          <h3>The Press</h3>
+          <p>Each form is compressed by hand in an oak mould, then cured in still air away from light.</p>
+        </article>
+        <article class="craft__step reveal">
+          <span class="craft__index">03</span>
+          <h3>The Fire</h3>
+          <p>A single firing at 1180°C gives the Monolith its incorruptible structure and its deep, unrepeatable hue.</p>
+        </article>
+        <article class="craft__step reveal">
+          <span class="craft__index">04</span>
+          <h3>The Mark</h3>
+          <p>Hand-numbered, sealed in a walnut case, and accompanied by a signed certificate of provenance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="editions" id="editions" aria-labelledby="editions-title">
+      <div class="editions__head">
+        <p class="eyebrow reveal">The Editions</p>
+        <h2 class="reveal" id="editions-title">Choose your permanence.</h2>
+      </div>
+      <div class="editions__grid">
+        <article class="edition reveal">
+          <h3 class="edition__name">The Standard</h3>
+          <p class="edition__price">$14,500</p>
+          <ul class="edition__list">
+            <li>Hand-pressed fired clay</li>
+            <li>Numbered 1&ndash;99</li>
+            <li>Walnut presentation case</li>
+            <li>Certificate of provenance</li>
+          </ul>
+          <a href="#acquire" class="btn btn--ghost edition__btn">Reserve</a>
+        </article>
+        <article class="edition edition--featured reveal">
+          <span class="edition__tag">Most Coveted</span>
+          <h3 class="edition__name">The Noir</h3>
+          <p class="edition__price">$38,000</p>
+          <ul class="edition__list">
+            <li>Reduction-fired obsidian finish</li>
+            <li>Numbered 1&ndash;12</li>
+            <li>Blackened steel vitrine</li>
+            <li>Private courier delivery</li>
+            <li>Lifetime custodianship registry</li>
+          </ul>
+          <a href="#acquire" class="btn btn--solid edition__btn">Reserve</a>
+        </article>
+        <article class="edition reveal">
+          <h3 class="edition__name">The Patron</h3>
+          <p class="edition__price">$120,000</p>
+          <ul class="edition__list">
+            <li>Sole edition, gold-leaf seam</li>
+            <li>Numbered 0 of 0</li>
+            <li>Private commissioning ceremony</li>
+            <li>Visit to the original seam</li>
+          </ul>
+          <a href="#acquire" class="btn btn--ghost edition__btn">Enquire</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote" aria-labelledby="quote-title">
+      <blockquote class="reveal">
+        <p id="quote-title">&ldquo;I have owned art, watches, and islands. The Monolith is the only thing that has ever owned me back.&rdquo;</p>
+        <cite>&mdash; A Private Collector, Geneva</cite>
+      </blockquote>
+    </section>
+
+    <section class="game" id="game" aria-labelledby="game-title">
+      <div class="game__head">
+        <p class="eyebrow reveal">An Indulgence</p>
+        <h2 class="reveal" id="game-title">Catch the gold.<br />Unlock your privilege.</h2>
+        <p class="game__sub reveal">Thirty seconds. Falling gold. Earn a private discount on your edition.</p>
+      </div>
+      <div class="game__stage reveal">
+        <div class="game__hud">
+          <span>Caught: <strong id="gScore">0</strong></span>
+          <span>Lives: <strong id="gLives">3</strong></span>
+          <span>Time: <strong id="gTime">30</strong>s</span>
+        </div>
+        <canvas id="gCanvas" width="900" height="500"></canvas>
+        <div class="game__overlay" id="gOverlay">
+          <div class="game__panel">
+            <h3 id="gTitle">Golden Brick Catch</h3>
+            <p id="gMsg">Move the tray. Catch gold. Avoid the Noir.</p>
+            <p class="game__code" id="gCode" hidden></p>
+            <div class="game__btns">
+              <button class="btn btn--solid" id="gStart" type="button">Begin</button>
+              <button class="btn btn--ghost" id="gCopy" hidden type="button">Copy code</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="acquire" id="acquire" aria-labelledby="acquire-title">
+      <div class="acquire__inner">
+        <p class="eyebrow reveal">Acquire The Monolith</p>
+        <h2 class="reveal" id="acquire-title">Reserve your edition.</h2>
+        <p class="acquire__sub reveal">A member of our atelier will respond within 48 hours to begin your custodianship.</p>
+        <form class="form reveal" id="form" novalidate>
+          <div class="form__row">
+            <div class="form__field">
+              <label class="form__label" for="name">Full name</label>
+              <input id="name" type="text" name="name" placeholder="Full name" required />
+            </div>
+            <div class="form__field">
+              <label class="form__label" for="email">Email address</label>
+              <input id="email" type="email" name="email" placeholder="Email address" required />
+            </div>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="edition">Edition</label>
+            <select id="edition" name="edition" required>
+              <option value="" disabled selected>Select an edition</option>
+              <option>The Standard — $14,500</option>
+              <option>The Noir — $38,000</option>
+              <option>The Patron — $120,000</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="message">Message</label>
+            <textarea id="message" name="message" placeholder="A note to the atelier (optional)" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--solid form__submit">Submit Reservation</button>
+          <p class="form__status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand">MONOLITH&reg;</span>
+      <p class="footer__fine">A singular object of fired clay. &copy; MMXXVI. All permanence reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
